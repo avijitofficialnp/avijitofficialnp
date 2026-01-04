@@ -37,11 +37,11 @@ I am a results-driven **Computer Science Student** and **UI/UX Designer** based 
 
 <table align="center" border="0">
   <tr>
-    <td width="50%"><img src="https://github-readme-stats.vercel.app/api?username=avijitofficialnp&theme=tokyonight&show_icons=true&hide_border=true&title_color=64FFDA&icon_color=64FFDA" /></td>
-    <td width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avijitofficialnp&theme=tokyonight&layout=compact&hide_border=true&title_color=64FFDA" /></td>
+    <td width="50%"><img src="https://github-readme-stats.vercel.app/api?username=avijitofficial.np&theme=tokyonight&show_icons=true&hide_border=true&title_color=64FFDA&icon_color=64FFDA" /></td>
+    <td width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avijitofficial.np&theme=tokyonight&layout=compact&hide_border=true&title_color=64FFDA" /></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="https://nirzak-streak-stats.vercel.app/?user=avijitofficialnp&theme=tokyonight&hide_border=true&stroke=64FFDA" width="100%" /></td>
+    <td colspan="2"><img src="https://nirzak-streak-stats.vercel.app/?user=avijitofficial.np&theme=tokyonight&hide_border=true&stroke=64FFDA" width="100%" /></td>
   </tr>
 </table>
 
