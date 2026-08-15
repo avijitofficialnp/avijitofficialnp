@@ -17,7 +17,7 @@
 I am a results-driven **Computer Science Student** and **UI/UX Designer** based in Nepal. My work focuses on bridging the gap between elegant design and efficient back-end logic. With a strong foundation in **C programming** and **Modern Web Standards (HTML5/CSS3)**, I build applications that are as functional as they are beautiful.
 
 ### 🏛 Academic Foundation
-* **Currently Pursuing:** Grade 12 in Computer Science at **Sunshine Secondary School**.
+* **Currently Pursuing:** Bachlors in BSc Hongs in Computer Science at ** ING ACADEMY**.
 * **Distinction:** 3.61 GPA in SEE from **Sunflower Secondary School**.
 * **Languages:** Native proficiency in **Nepali**, **Bengali**, **Maithili**, and professional fluency in **English**.
 
